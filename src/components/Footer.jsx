@@ -7,11 +7,6 @@ export default function Footer() {
   const { darkMode } = useDarkMode()
   const t = useTranslations('footer')
 
-  const links = [
-    { label: "Github", href: "https://github.com/KylanG" },
-    { label: "Soundcloud", href: "https://soundcloud.com/ssupply" },
-  ]
-
   return (
     <footer className={`relative z-10 flex flex-col md:flex-row justify-between items-center px-8 py-6 font-secondary gap-4 transition-colors duration-300 ${darkMode ? "text-white" : "text-black"}`}>
       <div className="flex flex-col w-full justify-center items-center">
@@ -32,23 +27,8 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="flex flex-col md:flex-row justify-between items-center w-full text-sm gap-4 md:gap-0">
+        <div className="flex justify-center items-center w-full text-sm">
           <p>{t('copyright', { year: new Date().getFullYear() })}</p>
-
-          <div className="flex gap-6">
-            {links.map(({ label, href }) => (
-              <a
-                key={label}
-                href={href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="nav-link"
-              >
-                <span className="nav-text first">{label}</span>
-                <span className="nav-text second" aria-hidden="true">{label}</span>
-              </a>
-            ))}
-          </div>
         </div>
       </div>
     </footer>
