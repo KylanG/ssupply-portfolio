@@ -22,7 +22,7 @@ export default function Image() {
           SSUPPLY
         </p>
         <p style={{ color: '#888888', fontSize: 36, margin: '16px 0 0' }}>
-          Front-end developer &amp; web designer · Rotterdam
+          Front-end developer &amp; web designer
         </p>
       </div>
     )

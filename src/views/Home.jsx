@@ -30,7 +30,6 @@ export default function Home() {
           subtitle={t('subtitle')}
           buttons={[
             { label: t('sayHello'), emoji: '👋🏻', href: 'mailto:info@seansupply.com', filled: true },
-            { label: t('downloadCv'), emoji: '🔗', href: '/kylan-groen-cv.pdf', external: true, filled: false },
           ]}
         />
         <MusicSection />

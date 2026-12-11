@@ -6,20 +6,20 @@ export async function generateMetadata({ params }) {
   return {
     title: locale === 'nl' ? 'Muziek' : locale === 'pt' ? 'Musica' : 'Music',
     description: locale === 'nl'
-      ? 'House muziekproducties van Kylan Sean Groen. Ontdek de nieuwste tracks en releases van SSUPPLY.'
+      ? 'House muziekproducties van SSUPPLY. Ontdek de nieuwste tracks en releases.'
       : locale === 'pt'
       ? 'Producoes musicais por SSUPPLY. Afro house e sons eletronicos como projeto criativo paralelo.'
-      : 'House music productions by Kylan Sean Groen. Explore the latest tracks and releases from SSUPPLY.',
+      : 'House music productions by SSUPPLY. Explore the latest tracks and releases.',
     openGraph: {
       type: 'website',
       siteName: 'SSUPPLY',
       images: [{ url: '/opengraph-image', width: 1200, height: 630 }],
       title: locale === 'nl' ? 'Muziek' : locale === 'pt' ? 'Musica' : 'Music',
       description: locale === 'nl'
-        ? 'House muziekproducties van Kylan Sean Groen. Ontdek de nieuwste tracks en releases van SSUPPLY.'
+        ? 'House muziekproducties van SSUPPLY. Ontdek de nieuwste tracks en releases.'
         : locale === 'pt'
         ? 'Producoes musicais por SSUPPLY. Afro house e sons eletronicos como projeto criativo paralelo.'
-        : 'House music productions by Kylan Sean Groen. Explore the latest tracks and releases from SSUPPLY.',
+        : 'House music productions by SSUPPLY. Explore the latest tracks and releases.',
       url: locale === 'nl' ? 'https://www.seansupply.com/nl/music' : locale === 'pt' ? 'https://www.seansupply.com/pt/music' : 'https://www.seansupply.com/music',
     },
     alternates: {

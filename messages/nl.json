@@ -10,11 +10,10 @@
     "homepage": "Naar de homepage"
   },
   "home": {
-    "titleLine1": "Hoi! Ik ben Kylan, een front-end",
+    "titleLine1": "Hoi! Ik ben SSUPPLY, een front-end",
     "titleLine2": "developer & web designer",
-    "subtitle": "Ik ben een developer en web designer gevestigd in Rotterdam, gepassioneerd door creativiteit en het tot leven brengen van pixel-perfecte designs.",
+    "subtitle": "Ik ben een developer en web designer, gepassioneerd door creativiteit en het tot leven brengen van pixel-perfecte designs.",
     "sayHello": "Zeg hallo",
-    "downloadCv": "CV downloaden",
     "faqTitle": "Veelgestelde vragen",
     "faqSubtitle": "Nog vragen? 🤯\nHier zijn de meest gestelde vragen",
     "faq": [
@@ -38,7 +37,7 @@
   },
   "about": {
     "title": "Over mij",
-    "subtitle": "Front-end developer en web designer gevestigd in Rotterdam, gepassioneerd door creativiteit en pixel-perfect design."
+    "subtitle": "Front-end developer en web designer, gepassioneerd door creativiteit en pixel-perfect design."
   },
   "work": {
     "title": "Bekijk een deel van mijn werk.",
@@ -69,7 +68,6 @@
     "ctaLine2": "of gewoon een vriendelijke groet uitwisselen!",
     "email": "Neem gerust contact op via",
     "sayHello": "Zeg hallo",
-    "downloadCv": "CV downloaden",
     "copyright": "© {year} SSUPPLY – Alle rechten voorbehouden"
   },
   "notFound": {
