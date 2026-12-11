@@ -8,7 +8,6 @@ export default function Footer() {
   const t = useTranslations('footer')
 
   const links = [
-    { label: "Linkedin", href: "https://www.linkedin.com/in/kylan-sean-groen/" },
     { label: "Github", href: "https://github.com/KylanG" },
     { label: "Soundcloud", href: "https://soundcloud.com/ssupply" },
   ]
@@ -29,9 +28,6 @@ export default function Footer() {
           <div className="flex flex-row gap-3">
             <Button href="mailto:info@seansupply.com" variant="primary">
               <span>{t('sayHello')}</span><span aria-hidden="true">👋🏻</span>
-            </Button>
-            <Button href="/kylan-groen-cv.pdf" variant="secondary" newTab>
-              <span>{t('downloadCv')}</span><span aria-hidden="true">🔗</span>
             </Button>
           </div>
         </div>
